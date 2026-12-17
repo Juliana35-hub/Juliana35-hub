@@ -1,55 +1,159 @@
-👩🏻‍💻 Juliana Oliveira
-Desenvolvedora Full Stack
+# 👩🏻‍💻 Juliana Oliveira
+**Desenvolvedora Full Stack**
 
 Me chamo Juliana Vasconcelos de Oliveira, tenho 19 anos e atualmente curso Análise e Desenvolvimento de Sistemas pela Estácio. Sou apaixonada por tecnologia desde pequena e sempre tive curiosidade em conhecer, aprender e explorar esse universo.
 
 Gosto de desenvolver projetos, experimentar novas ferramentas e transformar ideias em soluções digitais. Meu objetivo é me tornar uma Desenvolvedora Full Stack, ampliando meus conhecimentos em desenvolvimento Front-end e Back-end. Também tenho grande interesse em Inteligência Artificial e quero integrar essa área à minha trajetória profissional.
-💜 Conecte-se comigo
-<p align="left">
-  <a href="https://github.com/juliana35-hub">
-    <img src="https://img.shields.io/badge/GitHub-171426?style=for-the-badge&logo=github&logoColor=B9A2E8" alt="GitHub" />
+ <p align="left">
+  <a href="https://github.com/juliana35-hub" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-171426?style=for-the-badge" alt="GitHub" title="Visite meu GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/juliana-vasconcelos-de-oliveira-98775b317/">
-    <img src="https://img.shields.io/badge/LinkedIn-171426?style=for-the-badge&logo=linkedin&logoColor=B9A2E8" alt="LinkedIn" />
+  <a href="https://www.instagram.com/julianavs.tech/" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge" alt="Instagram" title="Visite meu Instagram" />
   </a>
-  <a href="https://juliana35-hub.github.io/meu-portifolio/">
-    <img src="https://img.shields.io/badge/Portf%C3%B3lio-171426?style=for-the-badge&logo=googlechrome&logoColor=B9A2E8" alt="Portfólio" />
+  <a href="https://www.linkedin.com/in/juliana-vasconcelos-de-oliveira-98775b317/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" title="Conecte-se comigo no LinkedIn" />
   </a>
-  <a href="https://www.instagram.com/julianavs.tech/">
-    <img src="https://img.shields.io/badge/Instagram-171426?style=for-the-badge&logo=instagram&logoColor=E63859" alt="Instagram" />
+  <a href="https://juliana35-hub.github.io/meu-portifolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portf%C3%B3lio-8B5CF6?style=for-the-badge" alt="Portfólio" title="Visite meu portfólio" />
   </a>
-</p>🚀 Linguagens e tecnologias
-Front-end
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40" alt="HTML5" title="HTML5" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40" alt="CSS3" title="CSS3" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40" alt="JavaScript" title="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40" alt="TypeScript" title="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40" alt="React" title="React" />
+  <a href="mailto:julianavasconcelosoliver@gmail.com">
+    <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge" alt="E-mail" title="Entre em contato por e-mail" />
+  </a>
 </p>
-Back-end e banco de dados
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" width="40" alt="Java" title="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" width="40" alt="Python" title="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40" alt="Node.js" title="Node.js" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40" alt="MySQL" title="MySQL" />
-</p>
-Ferramentas e design
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40" alt="Git" title="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="40" alt="GitHub" title="GitHub" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40" alt="Figma" title="Figma" />
-</p>📌 Projetos
-Alguns projetos que fazem parte da minha jornada como desenvolvedora:
-- Meu Portfólio: apresentação das minhas habilidades e projetos.
-- Cafeteria Website: página web com foco em interface e experiência do usuário.
-- Bloom Studio Nails: projeto de desenvolvimento web para um estúdio de unhas.
-<a href="https://github.com/juliana35-hub?tab=repositories">
-  <img src="https://img.shields.io/badge/Explorar%20reposit%C3%B3rios-171426?style=for-the-badge&logo=github&logoColor=B9A2E8" alt="Explorar repositórios" />
-</a>📊 Estatísticas do GitHub
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=juliana35-hub&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&hide_border=true&title_color=B9A2E8&icon_color=E63859" alt="Estatísticas do GitHub" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliana35-hub&layout=compact&theme=tokyonight&langs_count=8&hide_border=true&title_color=B9A2E8" alt="Linguagens mais utilizadas" />
-</p><p align="center">
-  <i>"A tecnologia me inspira a aprender, criar e transformar ideias em realidade."</i> 💜
+
+---
+### 🤖 Linguagens e Tecnologias
+
+<img 
+    align="left" 
+    alt="HTML"
+    title="HTML" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="CSS" 
+    title="CSS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="TypeScript"
+    title="TypeScript" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="React"
+    title="React" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Next.js" 
+    title="Next.js"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Bootstrap"
+    title="Bootstrap" 
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bootstrap/bootstrap-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Tailwind" 
+    title="Tailwind"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="SASS" 
+    title="SASS"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="PHP" 
+    title="PHP"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Laravel" 
+    title="Laravel"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/laravel/laravel-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="JQuery" 
+    title="JQuery"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jquery/jquery-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Git" 
+    title="Git"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" 
+/>
+<img 
+    align="left" 
+    alt="Python" 
+    title="Python"
+    width="30px" 
+    style="padding-right: 10px;" 
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" 
+/>
+
+### 📊 Estatísticas
+
+<p>
+  <img 
+    align="left" 
+    alt="GitHub Stats" 
+    height="200" 
+    style="padding-right: 10px;" 
+    src="https://github-readme-stats.vercel.app/api?username=Larissakich&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+  />
+
+<img 
+      align="left" 
+      alt="GitHub Stats" 
+      height="200" 
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=larissakich&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  />
+
 </p>
