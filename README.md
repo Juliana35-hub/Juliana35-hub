@@ -1,4 +1,5 @@
 👩🏻‍💻 Juliana Oliveira
+
 Desenvolvedora Full Stack
 
 Me chamo Juliana Vasconcelos de Oliveira, tenho 19 anos e atualmente curso Análise e Desenvolvimento de Sistemas pela Estácio. Sou apaixonada por tecnologia desde pequena e sempre tive curiosidade em conhecer, aprender e explorar esse universo.
