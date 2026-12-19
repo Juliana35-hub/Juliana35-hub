@@ -35,7 +35,7 @@ Gosto de desenvolver projetos, experimentar novas ferramentas e transformar idei
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="36" alt="Git" title="Git" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="36" alt="GitHub" title="GitHub" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="36" alt="Figma" title="Figma" />
-</p>📊 Estatísticas
+</p>Estatísticas
 <p align="center">
   <img width="49%" src="https://github-readme-stats.vercel.app/api?username=juliana35-hub&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br&hide_border=true&title_color=B9A2E8&icon_color=E63859" alt="Estatísticas do GitHub" />
   <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=juliana35-hub&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=8&hide_border=true&title_color=B9A2E8" alt="Tecnologias mais utilizadas" />
