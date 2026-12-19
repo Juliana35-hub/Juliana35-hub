@@ -1,4 +1,4 @@
-👩🏻‍💻 Juliana Oliveira
+JULIANA VASCONCELOS DE OLIVEIRA
 
 Desenvolvedora Full Stack
 
